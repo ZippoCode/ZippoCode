@@ -4,7 +4,9 @@
 Qualified software engineer with three years of experience consulting with clients seeking a machine learning engineer position where I can apply my deep learning knowledge to research, design, implementation, training, and evaluation of models.
 
 ### On working
-* [EnitaLingo](https://github.com/ZippoCode/EnItaLingo): An English-Italian Neural Machine Translator 
+* [EnitaLingo](https://github.com/ZippoCode/EnItaLingo): An English-Italian Neural Machine Translator
+* [PenaltyPrediction](https://github.com/ZippoCode/PenaltyVisual): An AI model that predicts where a player will kick a penalty.
+* [XOMind](https://github.com/ZippoCode/XOMind): A Tic-Tac-Toe model that uses reinforcement learning.
 
 ### Thesis Work
 * [Document Image Binarization using Fast Fourier Convolution](https://github.com/ZippoCode/DocumentImageBinarization)
