@@ -1,6 +1,6 @@
-# Salvatore Prochilo | Machine Learning Engineer
+# Salvatore Prochilo | Artificial Intelligence Engineer
 
-**Deep learning specialist** with 3+ years of experience designing and implementing neural networks for real-world applications. Focused on natural language processing, computer vision, and reinforcement learning.
+AI Engineer specializing in Computer Vision and Earth Observation, with expertise in satellite imagery processing, deep learning-based denoising, and real-time video analysis.
 
 ## 🛠 Technical Stack
 Python · TensorFlow · PyTorch · Deep Learning · Computer Vision · NLP · Reinforcement Learning
