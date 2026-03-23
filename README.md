@@ -16,10 +16,8 @@ Advanced signal processing using Fast Fourier Convolution for document image enh
 **[PenaltyVisual](https://github.com/ZippoCode/PenaltyVisual)** – Penalty Kick Prediction  
 Computer vision model predicting optimal penalty kick trajectories using deep learning.
 
+**[XOMind](https://github.com/ZippoCode/XOMind)** – Reinforcement learning Tic-Tac-Toe agent
+
 ## 📚 Other Projects
 
-- [XOMind](https://github.com/ZippoCode/XOMind) – Reinforcement learning Tic-Tac-Toe agent
 - [Computer Vision and Cognitive Systems](https://github.com/ZippoCode/project_vcs)
-- [Big Data Analysis](https://github.com/ZippoCode/Big-Data-Analysis)
-- [Search Movies Website](https://github.com/ZippoCode/searchfilm)
-- [Data Integration](https://github.com/ZippoCode/Tesina-Data-Integration)
