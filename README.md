@@ -1,23 +1,22 @@
-# Salvatore Prochilo | Artificial Intelligence Engineer
+## Hi, I'm Salvatore 👋
 
-AI Engineer specializing in Computer Vision and Earth Observation, with expertise in satellite imagery processing, deep learning-based denoising, and real-time video analysis.
+I'm an AI engineer specialising in computer vision and deep learning, from model design to deployment. At Starion Group I currently apply this to satellite imagery: I build models for Sentinel-1 radar data and run them on edge hardware like the NVIDIA Jetson.
 
-## 🛠 Technical Stack
-Python · TensorFlow · PyTorch · Deep Learning · Computer Vision · NLP · Reinforcement Learning
+Most of that work lives in private repositories, so what you see here are my thesis and side projects.
 
-## 🚀 Featured Projects
+### What I work with
 
-**[EnItaLingo](https://github.com/ZippoCode/EnItaLingo)** – English-Italian Neural Machine Translator  
-Sequence-to-sequence model with attention mechanisms for multilingual NMT.
+- **Deep learning & computer vision:** PyTorch, OpenCV, CNNs, Transformers, diffusion models, image restoration, segmentation, object detection
+- **Deployment:** ONNX, TensorRT, NVIDIA Jetson, Docker, Slurm on HPC clusters
+- **LLMs & retrieval:** Hugging Face, RAG, ChromaDB
+- **Earth observation:** Sentinel-1/2, SAR, GDAL, Rasterio
 
-**[Document Image Binarization](https://github.com/ZippoCode/DocumentImageBinarization)** – Thesis Work  
-Advanced signal processing using Fast Fourier Convolution for document image enhancement.
+### Project I'm proud of
 
-**[PenaltyVisual](https://github.com/ZippoCode/PenaltyVisual)** – Penalty Kick Prediction  
-Computer vision model predicting optimal penalty kick trajectories using deep learning.
+📜 **[Document Image Binarization using Fast Fourier Convolution](https://github.com/ZippoCode/DocumentImageBinarization)**, my MSc thesis. A fully convolutional network that separates ink from paper in old, damaged documents, evaluated on ten DIBCO benchmarks.
 
-**[XOMind](https://github.com/ZippoCode/XOMind)** – Reinforcement learning Tic-Tac-Toe agent
+### Links
 
-## 📚 Other Projects
-
-- [Computer Vision and Cognitive Systems](https://github.com/ZippoCode/project_vcs)
+- 🌐 Website: [salvatoreprochilo.com](https://salvatoreprochilo.com)
+- 💼 LinkedIn: [salvatore-prochilo](https://www.linkedin.com/in/salvatore-prochilo)
+- 🛰️ SAR denoising case study: [salvatoreprochilo.com/projects/sar-denoiser](https://salvatoreprochilo.com/projects/sar-denoiser/)
